@@ -16,7 +16,7 @@ substitute `?`. The device doesn't have a SIM card.
 22.4878540135 7 {'network_operator_name': '', 'network_operator': ''} 
 22.498145113 SKIPPING 8 
 22.5018119907 9 {'SIM_country_code': '', 'SIM_operator_name': '', 'SIM_operator': '', 'SIM_state': 1} 
-22.5230200386 10 {'phone_type': 1, 'data_activity': 0, 'call_state': 0, 'data_state': 0, 'network_type': 0, 'device_id': '355499060452427'} 
+22.5230200386 10 {'phone_type': 1, 'data_activity': 0, 'call_state': 0, 'data_state': 0, 'network_type': 0, 'device_id': '...'} 
 22.5511660671 11 {'airplane_mode': False, 'ringer_mode': 0} 
 22.5642960167 12 {'name': 'Built-in Screen', 'brightness_mode': '1', 'brightness': '82', 'state': 2, 'size_x': 1440, 'size_y': 2392, 'timeout': '1800000', 'rotation': 0} 
 22.5807030296 13 {'max_media_volume': 15, 'media_volume': 13, 'max_ringer_volume': 7, 'ringer_volume': 0} 
