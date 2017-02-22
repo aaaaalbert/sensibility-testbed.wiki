@@ -2,5 +2,5 @@ Welcome to the sensibility-testbed wiki!
 
 Let's collect data from all sensors of all devices we can get hold off.
 
-[Samsung S4 running Android 5.0.1](samsung-s4-5.0.1)
-[Nexus 6 running Android 7.1.1](nexus-6--7.0.1)
+* [Samsung S4 running Android 5.0.1](samsung-s4--5.0.1)
+* [Nexus 6 running Android 7.1.1](nexus-6--7.0.1)
