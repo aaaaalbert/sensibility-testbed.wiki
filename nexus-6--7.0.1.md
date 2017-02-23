@@ -3,7 +3,7 @@
 (Collected running test_sensors.r2py, manually stripped of PII)
 
 Note: The Bluetooth name of this device is full of yummy Unicode, thus the
-substitute `?`. The device doesn't have a SIM card.
+substitute `?`. The device doesn't have a SIM card. I still see one cell.
 
 ```
 0.175596961984 0 {'local_address': '02:00:00:00:00:00', 'state': 12, 'scan_mode': 21, 'local_name': '????x??s 6'} 
@@ -14,7 +14,7 @@ substitute `?`. The device doesn't have a SIM card.
 18.4796660042 5 [] 
 22.4703819847 6 [{'is_failover': False, 'is_connected': True, 'type_name': 'WIFI', 'detailed_state': 'CONNECTED', 'is_roaming': False, 'subtype_name': '', 'subtype': 0, 'state': 'CONNECTED', 'is_available': True, 'is_connected_or_connecting': True, 'type': 1, 'extra_info': '"..."'}] 
 22.4878540135 7 {'network_operator_name': '', 'network_operator': ''} 
-22.498145113 SKIPPING 8 
+22.498145113 8 [{'asu_level': 8, 'dbm': -97, 'level': 3, 'psc': 209, 'cid': ..., 'mcc': 232, 'lac': ..., 'is_registered': False, 'mnc': 3}, {'asu_level': 16, 'dbm': -81, 'level': 4, 'psc': 4, 'cid': 2147483647, 'mcc': 2147483647, 'lac': 2147483647, 'is_registered': False, 'mnc': 2147483647}, {'asu_level': 16, 'dbm': -81, 'level': 4, 'psc': 477, 'cid': 2147483647, 'mcc': 2147483647, 'lac': 2147483647, 'is_registered': False, 'mnc': 2147483647}, {'asu_level': 16, 'dbm': -81, 'level': 4, 'psc': 498, 'cid': 2147483647, 'mcc': 2147483647, 'lac': 2147483647, 'is_registered': False, 'mnc': 2147483647}, {'asu_level': 15, 'dbm': -83, 'level': 4, 'psc': 75, 'cid': 2147483647, 'mcc': 2147483647, 'lac': 2147483647, 'is_registered': False, 'mnc': 2147483647}, {'asu_level': 17, 'dbm': -79, 'level': 4, 'psc': 209, 'cid': 2147483647, 'mcc': 2147483647, 'lac': 2147483647, 'is_registered': False, 'mnc': 2147483647}]
 22.5018119907 9 {'SIM_country_code': '', 'SIM_operator_name': '', 'SIM_operator': '', 'SIM_state': 1} 
 22.5230200386 10 {'phone_type': 1, 'data_activity': 0, 'call_state': 0, 'data_state': 0, 'network_type': 0, 'device_id': '...'} 
 22.5511660671 11 {'airplane_mode': False, 'ringer_mode': 0} 
