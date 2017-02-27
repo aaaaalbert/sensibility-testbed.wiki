@@ -1,6 +1,5 @@
 (Collected running `test_sensors.r2py`, manually stripped of PII, re-indented for better readability)
 
-Motorola Moto G (1st Generation), Android 5.0.2 (re-indented for petter readability and PII stripped)
 ```python
 0.235092163086 0 {
   "local_address": "F4:F1:E1:...",
