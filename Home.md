@@ -1,6 +1,7 @@
 Welcome to the sensibility-testbed wiki!
 
 Let's collect data from all sensors of all devices we can get hold off.
+Here's a basic script for that: https://github.com/SensibilityTestbed/repy_v2/blob/add-sensorlock/testsV2/test_sensors.r2py
 
 * [LG H420 running Android 5.0.1](lg-h420--5.0.1)
 * [Samsung S4 running Android 5.0.1](samsung-s4--5.0.1)
